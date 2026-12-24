@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+graph*.png
+dataset.csv
+report.txt
+*.bundle
